@@ -1,0 +1,8 @@
+{
+  "name": "FlowDeck 织流",
+  "description": "面向视觉与数据工作流的低代码卡片拖拽编排平台，支持节点连线、实时预览与一键编排执行。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
